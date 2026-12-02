@@ -1,4 +1,5 @@
-# ok
+# blocks every ai crawler bot i could find
+# if there's some missing, let me know on discord (@.hellot.)!
 User-agent: *
 User-agent: Grok
 User-agent: GrokBot
@@ -245,4 +246,53 @@ User-agent: Baiduspider-video
 User-agent: Discordbot
 User-agent: Fiddler
 User-agent: Fiddler-Everywhere
+User-agent: __usage_ai-training
+User-agent: AgentDataBot
+User-agent: AGI Agent
+User-agent: AIWebIndex
+User-agent: amazon-QBusiness
+User-agent: BixelBot
+User-agent: CartAI Agentic Commerce
+User-agent: Claude-Agent
+User-agent: CledaraBot
+User-agent: CloudflareBrowserRenderingCrawler
+User-agent: Codex
+User-agent: Diffbot-User
+User-agent: Dot
+User-agent: DoubaoBot
+User-agent: ElevenlabsBot
+User-agent: ElevenlabsCrawler
+User-agent: ERNIEBot
+User-agent: ExaSearchBot
+User-agent: ExaUser
+User-agent: GeneralRetrievalBot
+User-agent: Google-GeminiNotebook
+User-agent: Grok Bot
+User-agent: GrokAppAndroid
+User-agent: Haiku-SearchBot
+User-agent: HarkBot
+User-agent: HatchFeed
+User-agent: Hunyuan
+User-agent: Instinct
+User-agent: KeenableBot
+User-agent: Kimi-Agent
+User-agent: Kimi-SearchBot
+User-agent: KimiBot
+User-agent: Lightpanda
+User-agent: Liner-User
+User-agent: MiniMaxAgent
+User-agent: MistralAI-Index
+User-agent: MistralAI-Training
+User-agent: MoonshotBot
+User-agent: Mozilla-Tabstack
+User-agent: Muse
+User-agent: nbot
+User-agent: Payhawk Invoice Fetching Agent
+User-agent: qodercli
+User-agent: QwenBot
+User-agent: Reflectionbot
+User-agent: ScryBot
+User-agent: TongyiBot
+User-agent: YiBot
+User-agent: YiyanBot
 Disallow: /
