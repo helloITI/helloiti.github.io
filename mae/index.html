@@ -26,10 +26,10 @@ swfobject.embedSWF("myavatareditor.swf", "editorSWFContainer", "640", "500", "10
 <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 	
 <script type="text/javascript">
-window.RufflePlayer = window.RufflePlayer;
+window.RufflePlayer = window.RufflePlayer || {};
 window.RufflePlayer.config = {
-  "autoplay": "on", 
-  "unmuteOverlay": "hidden", 
+  "autoplay": "on",
+  "unmuteOverlay": "hidden",
   "wmode": "transparent",
   "allowScriptAccess": true,
   "polyfills": true,
