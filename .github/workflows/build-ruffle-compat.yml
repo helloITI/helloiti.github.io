@@ -1,0 +1,40 @@
+name: Build Ruffle compat
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Convert Ruffle to older JavaScript
+        run: |
+          mkdir /tmp/build
+          cd /tmp/build
+          npm init -y
+          npm install @ruffle-rs/ruffle@0.8.0 @babel/core @babel/cli @babel/preset-env
+          cp -r node_modules/@ruffle-rs/ruffle ./ruffle-src
+          cat > babel.config.json <<'EOF'
+          {
+            "sourceType": "script",
+            "presets": [
+              ["@babel/preset-env", {
+                "targets": { "chrome": "57", "firefox": "52", "safari": "11" },
+                "modules": false
+              }]
+            ]
+          }
+          EOF
+          npx babel ruffle-src --out-dir "$GITHUB_WORKSPACE/ruffle-compat" --copy-files
+      - name: Commit the result
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add ruffle-compat
+          git commit -m "Build Ruffle compat copy" || echo "nothing to commit"
+          git push
